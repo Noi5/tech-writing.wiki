@@ -93,7 +93,7 @@ Additionally, providing a medical certificate proving good health condition is r
 
 **A1.4.3:** Place tools and devices in a designated place<br>
 
-## Additional Materials
+# Additional Materials
 <details>
 <summary> See additional materials </summary>
 <br>
