@@ -39,7 +39,7 @@ Additionally, providing a medical certificate proving good health condition is r
 
 ## Process Map 
 <p align="center">
-  <img src="https://github.com/Noi5/tech-writing/blob/main/MAP%20Construction%20Site%20Safety%20Rules.PNG?raw=true" title="Process Map" width=75%>
+  <img src="https://github.com/Noi5/tech-writing/blob/main/MAP%20Construction%20Site%20Safety%20Rules.PNG?raw=true" title="Process Map" width=85%>
 </p>
 
 # Safety Instructions
