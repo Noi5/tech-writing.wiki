@@ -1,3 +1,3 @@
 List of technical documentation samples. 
 
-> Refer to the right panel to navigate through the submitted documents. 
+> `Refer to the panel on the right to navigate through the submitted documents. `
