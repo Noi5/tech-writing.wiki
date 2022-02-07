@@ -2,6 +2,7 @@
 **1. [Document Information](#document-information)**
 * [Purpose](#purpose)
 * [General Remarks](#general-remarks)
+* [Process Map](#process-map)
 
 
 **2. [Safety Instructions](#safety-instructions)**
@@ -35,6 +36,11 @@ Additionally, providing a medical certificate proving good health condition is r
 > - `Temperature in the room is from 10-150C `
 > - `Tool and equipment power cables are placed safely`
 <br>
+
+## Process Map 
+<p align="center">
+  <img src="https://github.com/Noi5/tech-writing/blob/main/MAP%20Construction%20Site%20Safety%20Rules.PNG?raw=true" title="Process Map" width=75%>
+</p>
 
 # Safety Instructions
 ## A1.1 Prepare for Construction Work
