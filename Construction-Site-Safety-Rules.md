@@ -16,7 +16,7 @@
 
 # Document Information
 ## Purpose
-The document provides guidelines for workers who perform construction work independently.
+The document outlines general guidelines for workers who perform construction work independently.
 
 ## General Remarks
 Employees who are to perform construction work independently should possess a good knowledge of:<br>
@@ -37,33 +37,28 @@ Additionally, providing a medical certificate proving good health condition is r
 > - `Tool and equipment power cables are placed safely`
 <br>
 
-## Process Map 
-<p align="center">
-  <img src="https://github.com/Noi5/tech-writing/blob/main/MAP%20Construction%20Site%20Safety%20Rules.PNG?raw=true" title="Process Map" width=100%>
-</p>
 
 # Safety Instructions
-## A1.1 Prepare for Construction Work
-**A1.1.1:** Get acquainted with the scope of work to be performed
+## Prepare for Construction Work
++ Get acquainted with the scope of work to be performed
 
-**A1.1.2:** Prepare necessary personal protective equipment depending on the type of materials used and activities to be performed
++ Prepare necessary personal protective equipment depending on the type of materials used and activities to be performed
 
-**A1.1.3:** Prepare proper spot lighting
++ Prepare proper spot lighting
 
-**A1.1.4:** Ensure proper ventilation of the room
++ Ensure proper ventilation of the room
 
-**A1.1.5:** Ensure tool and equipment power cables are placed safely
++ Ensure tool and equipment power cables are placed safely
 
-**A1.1.6:** In case of injury follow [A1.3 Follow Emergency Rules in Case of Injury](#a13-follow-emergency-rules-in-case-of-injury)<br>
++ In case of injury follow [A1.3 Follow Emergency Rules in Case of Injury](#a13-follow-emergency-rules-in-case-of-injury)<br>
 
 <div align="right">  
 
  **Return to [Table of Contents](#table-of-contents)** 
 </div>
 
-## A1.2 Abide by Work Guidelines
+## Abide by Work Guidelines
 
-**A1.2.1:** Follow the guidelines below:<br>
 - Perform work in accordance with technology intended for the materials used
 - Always use a respiratory protective equipment while performing work causing considerable dusting
 - Use a respiratory protective equipment, protective clothing and shoes while using flammable materials or materials creating explosive mixtures
@@ -87,29 +82,29 @@ Additionally, providing a medical certificate proving good health condition is r
  **Return to [Table of Contents](#table-of-contents)** 
 </div>
 
-## A1.3 Follow Emergency Rules in Case of Injury
+## Follow Emergency Rules in Case of Injury
 
-**A1.3.1:** Examine the victim’s condition and contact a health care institution<br>
-- In case you cannot provide the first aid, ask someone nearby for help
++ Examine the victim’s condition and contact a health care institution<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - In case you cannot provide the first aid, ask someone nearby for help
 
-**A1.3.2:** If required, perform CPR until a physician arrives
++ If required, perform CPR until a physician arrives
 
-**A1.3.3:** In the case of a suspected damage to the spinal column, do not change the position of the injured person
++ In the case of a suspected damage to the spinal column, do not change the position of the injured person
 
-**A1.3.4:** Do not leave a victim without supervision<br>
++ Do not leave a victim without supervision<br>
 
 <div align="right">  
 
  **Return to [Table of Contents](#table-of-contents)** 
 </div>
 
-## A1.4 Complete Construction Work 
+## Complete Construction Work 
 
-**A1.4.1:** Clean the workspace
++ Clean the workspace
 
-**A1.4.2:** Remove unnecessary materials
++ Remove unnecessary materials
 
-**A1.4.3:** Place tools and devices in a designated place<br>
++ Place tools and devices in a designated place<br>
 
 <div align="right">  
 
