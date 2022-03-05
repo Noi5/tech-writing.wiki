@@ -6,10 +6,10 @@
 
 
 **2. [Safety Instructions](#safety-instructions)**
-* [A1.1 Prepare for Construction Work](#a11-prepare-for-construction-work)
-* [A1.2 Abide by Work Guidelines](#a12-abide-by-work-guidelines)
-* [A1.3 Follow Emergency Rules in Case of Injury](#a13-follow-emergency-rules-in-case-of-injury)
-* [A1.4 Complete Construction Work](#a14-complete-construction-work) 
+* [Prepare for Construction Work](#a11-prepare-for-construction-work)
+* [Abide by Work Guidelines](#a12-abide-by-work-guidelines)
+* [Follow Emergency Rules in Case of Injury](#a13-follow-emergency-rules-in-case-of-injury)
+* [Complete Construction Work](#a14-complete-construction-work) 
 
 **3. [Additional Materials](#additional-materials)**
 
