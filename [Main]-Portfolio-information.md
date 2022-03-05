@@ -1,2 +1,2 @@
 
-Sample documentation
+Sample documentation.
