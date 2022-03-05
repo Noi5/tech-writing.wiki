@@ -50,7 +50,7 @@ Additionally, providing a medical certificate proving good health condition is r
 
 + Ensure tool and equipment power cables are placed safely
 
-+ In case of injury follow [A1.3 Follow Emergency Rules in Case of Injury](#a13-follow-emergency-rules-in-case-of-injury)<br>
++ In case of injury see [Follow Emergency Rules in Case of Injury](#a13-follow-emergency-rules-in-case-of-injury)<br>
 
 <div align="right">  
 
