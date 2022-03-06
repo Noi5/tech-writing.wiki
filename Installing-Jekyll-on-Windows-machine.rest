@@ -8,7 +8,7 @@
 Installing required components
 ******************************
 
-1. Go to `Ruby <https://rubyinstaller.org/downloads/>`_ and download the latest version.
+1. Go to `Ruby <https://rubyinstaller.org/downloads/>`_ and download the latest version of the installer.
 
    .. image:: https://user-images.githubusercontent.com/98960703/156918079-9ffe7328-a4d2-4092-ac5b-2c425813b04a.PNG
 
@@ -24,9 +24,9 @@ Installing required components
 
       .. image:: https://user-images.githubusercontent.com/98960703/156923747-83f727ea-c047-40da-9752-cb87baf835a2.PNG
 
-#. Install all three components by typing the relevant number.
-#. Await the installation completion.
-#. Check if the installation was successful.
+#. Install all three components consecutively.
+#. Wait for the installation to complete.
+#. Check if the components are installed correctly.
 
    * Click the search box in your taskbar and type ``cmd``.
    * Once command prompt opens, type ``ruby -v``.
@@ -47,7 +47,7 @@ Installing required components
 
    .. image:: https://user-images.githubusercontent.com/98960703/156923797-e3526f06-b369-4e27-90af-8742d62e44d7.PNG
 
-#. Check if the installation was successful.
+#. Check if Jekyll installed correctly.
    
    * Type ``jekyll -v``.
 
