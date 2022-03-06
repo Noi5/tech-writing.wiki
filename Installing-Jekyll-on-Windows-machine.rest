@@ -5,8 +5,8 @@
 * Ruby (version 2.5.0 or higher)
 * RubyGems 
 
-Installing Ruby
-***************
+Installing required components
+******************************
 
 1. Go to `Ruby <https://rubyinstaller.org/downloads/>`_ and download the latest version.
 
