@@ -1,19 +1,12 @@
 .. _installing_jekyll:
 
-To complete the installation you have to download
-
-* Ruby (version 2.5.0 or higher)
-* RubyGems
-
-Installing Ruby
-***************
-
-The following procedure involves using a desktop device and a connectivity board to run DFU.
-
 **Prerequisites:**
 
 * Ruby (version 2.5.0 or higher)
 * RubyGems 
+
+Installing Ruby
+***************
 
 1. Go to `Ruby <https://rubyinstaller.org/downloads/>`_ and download the latest file
 
