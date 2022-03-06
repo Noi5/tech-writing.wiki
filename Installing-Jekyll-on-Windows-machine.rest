@@ -22,7 +22,7 @@ Installing required components
       .. note::
          Command prompt should open.
 
-      .. image:: https://user-images.githubusercontent.com/98960703/156918526-67715b16-1908-419f-ba54-d1b9e5128075.PNG
+      .. image:: https://user-images.githubusercontent.com/98960703/156923747-83f727ea-c047-40da-9752-cb87baf835a2.PNG
 
 #. Install all three components by typing the relevant number.
 #. Await the installation completion.
@@ -34,18 +34,18 @@ Installing required components
       .. note::
         If you see information about the version installed, it means the installation was successful.
 
-      .. image:: https://user-images.githubusercontent.com/98960703/156918575-8c8ac5b2-1094-4fb3-9fb1-c6e991b54ac4.PNG
+      .. image:: https://user-images.githubusercontent.com/98960703/156923755-ba40b4c3-3e94-4b2f-9169-c0169ff87d2c.PNG
 
    * Type ``gem -v``.
 
       .. note::
        If you see information about the version installed, it means the installation was successful.
 
-      .. image:: https://user-images.githubusercontent.com/98960703/156918592-99090a12-3e61-42e8-935b-7e8f5d6a2714.PNG
+      .. image:: https://user-images.githubusercontent.com/98960703/156923780-89cacd38-35ed-4a4a-9bc3-54121c9ed51f.PNG
 
 #. Install Jekyll by typing ``gem install jekyll bundler``.
 
-   .. image:: https://user-images.githubusercontent.com/98960703/156918720-3fdf5ca8-665e-4991-82f9-23b345e41bf3.PNG
+   .. image:: https://user-images.githubusercontent.com/98960703/156923797-e3526f06-b369-4e27-90af-8742d62e44d7.PNG
 
 #. Check if the installation was successful.
    
@@ -54,6 +54,6 @@ Installing required components
        .. note::
          If you see information about the version installed, it means the installation was successful.
 
-       .. image:: https://user-images.githubusercontent.com/98960703/156918745-4aeb570b-9cef-4600-9e66-723ea15811b8.PNG
+       .. image:: https://user-images.githubusercontent.com/98960703/156923826-a221a687-6d23-455d-a9a1-a4e18e4a2a30.PNG
 
  
