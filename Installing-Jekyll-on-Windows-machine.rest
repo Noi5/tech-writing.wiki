@@ -1,6 +1,6 @@
 .. _installing_jekyll:
 
-To complete installation you have to download
+To complete the installation you have to download
 
 * Ruby (version 2.5.0 or higher)
 * RubyGems
