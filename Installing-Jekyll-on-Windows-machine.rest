@@ -1,8 +1,5 @@
 .. _installing_jekyll:
 
-Installing Jekyll on Windows machine
-####################################
-
 To complete installation you have to download
 
 * Ruby (version 2.5.0 or higher)
